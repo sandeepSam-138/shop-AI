@@ -1,0 +1,4 @@
+Here are the shelf locations:
+- eggs -> Shelf 3
+- milk -> Shelf 3
+- rice -> Shelf 4

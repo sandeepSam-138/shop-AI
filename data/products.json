@@ -1,0 +1,17 @@
+{
+  "products": [
+    { "name": "apple", "shelf": 1, "synonyms": ["apples", "red apple", "green apple"] },
+    { "name": "banana", "shelf": 1, "synonyms": ["bananas"] },
+    { "name": "milk", "shelf": 3, "synonyms": ["dairy milk", "whole milk", "skim milk"] },
+    { "name": "bread", "shelf": 2, "synonyms": ["loaf", "sandwich bread"] },
+    { "name": "eggs", "shelf": 3, "synonyms": ["egg"] },
+    { "name": "detergent", "shelf": 5, "synonyms": ["laundry detergent", "washing powder"] },
+    { "name": "toothpaste", "shelf": 6, "synonyms": ["paste", "tooth paste"] },
+    { "name": "shampoo", "shelf": 6, "synonyms": ["hair wash"] },
+    { "name": "rice", "shelf": 4, "synonyms": ["brown rice", "basmati"] },
+    { "name": "pasta", "shelf": 4, "synonyms": ["spaghetti", "macaroni"] },
+    { "name": "tomato", "shelf": 1, "synonyms": ["tomatoes"] },
+    { "name": "chicken", "shelf": 7, "synonyms": ["chicken breast", "chicken thighs"] },
+    { "name": "coffee", "shelf": 8, "synonyms": ["ground coffee", "instant coffee"] }
+  ]
+}

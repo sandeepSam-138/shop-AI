@@ -1,0 +1,4 @@
+Here are the shelf locations:
+- chicken -> Shelf 7
+- milk -> Shelf 3
+- rice -> Shelf 4
